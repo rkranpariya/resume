@@ -24,7 +24,6 @@ export default function Projects() {
     <section id="projects" className="relative py-20 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          eyebrow="Portfolio"
           title="Featured Projects"
           subtitle="Selected responsive websites and e-commerce storefront projects built with clean frontend architecture."
         />
