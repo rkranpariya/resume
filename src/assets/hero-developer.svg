@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" fill="none">
+  <defs>
+    <radialGradient id="heroGlowResume" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#2dd4bf" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#f8fbfc" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cardBgResume" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f3f9fb" />
+    </linearGradient>
+    <linearGradient id="accentGradResume" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e7490" />
+      <stop offset="55%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+    <linearGradient id="cardStrokeResume" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e7490" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.24" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="320" cy="270" r="245" fill="url(#heroGlowResume)" />
+  <circle cx="320" cy="270" r="215" stroke="#0e7490" stroke-opacity="0.16" stroke-dasharray="6 8" />
+  <circle cx="320" cy="270" r="165" stroke="#0284c7" stroke-opacity="0.15" />
+
+  <!-- Main IDE Window -->
+  <rect x="78" y="88" width="440" height="310" rx="22" fill="url(#cardBgResume)" stroke="url(#cardStrokeResume)" stroke-width="1.5" />
+  <rect x="78" y="88" width="440" height="44" rx="22" fill="#e6f4f8" />
+  <rect x="78" y="114" width="440" height="18" fill="#e6f4f8" />
+  <line x1="78" y1="132" x2="518" y2="132" stroke="#bae6fd" stroke-width="1" />
+
+  <circle cx="106" cy="110" r="5.5" fill="#0e7490" />
+  <circle cx="126" cy="110" r="5.5" fill="#0284c7" />
+  <circle cx="146" cy="110" r="5.5" fill="#0d9488" />
+
+  <rect x="180" y="99" width="160" height="22" rx="8" fill="#ffffff" stroke="#bae6fd" stroke-width="1" />
+  <text x="260" y="114" text-anchor="middle" fill="#0f172a" font-family="monospace" font-size="11" font-weight="600">Portfolio.jsx</text>
+
+  <!-- Sidebar strip -->
+  <rect x="94" y="148" width="52" height="232" rx="12" fill="#f1f8fa" stroke="#bae6fd" />
+  <circle cx="120" cy="176" r="10" fill="#0e7490" fill-opacity="0.14" stroke="#0e7490" />
+  <rect x="108" y="206" width="24" height="6" rx="3" fill="#bae6fd" />
+  <rect x="108" y="224" width="24" height="6" rx="3" fill="#0284c7" fill-opacity="0.5" />
+  <rect x="108" y="242" width="24" height="6" rx="3" fill="#99f6e4" />
+  <rect x="108" y="260" width="24" height="6" rx="3" fill="#bae6fd" />
+
+  <!-- Code lines -->
+  <text x="166" y="172" fill="#0284c7" font-family="monospace" font-size="12.5" font-weight="700">const</text>
+  <text x="212" y="172" fill="#0e7490" font-family="monospace" font-size="12.5" font-weight="700">Developer</text>
+  <text x="288" y="172" fill="#64748b" font-family="monospace" font-size="12.5">= () =&gt; &#123;</text>
+
+  <text x="184" y="198" fill="#64748b" font-family="monospace" font-size="12">name:</text>
+  <text x="232" y="198" fill="#0d9488" font-family="monospace" font-size="12" font-weight="700">'Rinkal Dholariya'</text>
+
+  <text x="184" y="222" fill="#64748b" font-family="monospace" font-size="12">stack:</text>
+  <text x="238" y="222" fill="#0e7490" font-family="monospace" font-size="12" font-weight="600">['React', 'Tailwind', 'Liquid']</text>
+
+  <text x="184" y="246" fill="#64748b" font-family="monospace" font-size="12">focus:</text>
+  <text x="238" y="246" fill="#0f172a" font-family="monospace" font-size="12" font-weight="600">'Responsive UI &amp; Shopify'</text>
+
+  <rect x="184" y="268" width="134" height="8" rx="4" fill="#0e7490" fill-opacity="0.22" />
+  <rect x="184" y="286" width="210" height="8" rx="4" fill="#0284c7" fill-opacity="0.2" />
+  <rect x="184" y="304" width="166" height="8" rx="4" fill="#0d9488" fill-opacity="0.22" />
+  <rect x="184" y="322" width="120" height="8" rx="4" fill="#bae6fd" />
+  <text x="166" y="352" fill="#64748b" font-family="monospace" font-size="12.5">&#125;;</text>
+
+  <!-- Floating UI Preview Card -->
+  <rect x="352" y="274" width="224" height="178" rx="20" fill="#ffffff" stroke="url(#cardStrokeResume)" stroke-width="1.5" />
+  <rect x="370" y="294" width="188" height="72" rx="12" fill="#f0fdfa" stroke="#99f6e4" />
+  <circle cx="404" cy="330" r="18" fill="url(#accentGradResume)" />
+  <path d="M397 330l5 5 10-11" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="434" y="316" width="102" height="10" rx="5" fill="#0f172a" fill-opacity="0.85" />
+  <rect x="434" y="334" width="72" height="8" rx="4" fill="#64748b" fill-opacity="0.55" />
+
+  <rect x="370" y="382" width="88" height="24" rx="8" fill="#e6f4f8" stroke="#bae6fd" />
+  <rect x="382" y="391" width="64" height="6" rx="3" fill="#0e7490" />
+  <rect x="468" y="382" width="90" height="24" rx="8" fill="url(#accentGradResume)" />
+  <rect x="486" y="391" width="54" height="6" rx="3" fill="#ffffff" />
+
+  <rect x="370" y="420" width="188" height="14" rx="7" fill="#e6f4f8" />
+  <rect x="370" y="420" width="128" height="14" rx="7" fill="url(#accentGradResume)" />
+
+  <!-- Floating React Badge -->
+  <rect x="454" y="52" width="128" height="64" rx="16" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5" />
+  <circle cx="486" cy="84" r="14" fill="#e6f4f8" />
+  <ellipse cx="486" cy="84" rx="12" ry="5" stroke="#0e7490" stroke-width="1.5" />
+  <ellipse cx="486" cy="84" rx="12" ry="5" transform="rotate(60 486 84)" stroke="#0e7490" stroke-width="1.5" />
+  <ellipse cx="486" cy="84" rx="12" ry="5" transform="rotate(-60 486 84)" stroke="#0e7490" stroke-width="1.5" />
+  <circle cx="486" cy="84" r="2.5" fill="#0284c7" />
+  <text x="512" y="80" fill="#0f172a" font-family="sans-serif" font-weight="700" font-size="12">React.js</text>
+  <text x="512" y="96" fill="#64748b" font-family="sans-serif" font-size="10">UI Systems</text>
+
+  <!-- Floating Shopify Liquid Badge -->
+  <rect x="52" y="378" width="154" height="66" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5" />
+  <rect x="68" y="394" width="34" height="34" rx="10" fill="#f0fdfa" stroke="#5eead4" />
+  <path d="M85 403v16M77 411h16" stroke="#0d9488" stroke-width="2" stroke-linecap="round" />
+  <text x="112" y="407" fill="#0f172a" font-family="sans-serif" font-weight="700" font-size="12">Shopify Liquid</text>
+  <text x="112" y="423" fill="#64748b" font-family="sans-serif" font-size="10">Storefronts</text>
+</svg>
