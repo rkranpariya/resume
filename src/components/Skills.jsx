@@ -25,7 +25,7 @@ const SKILL_ICON_MAP = {
  */
 export default function Skills() {
   return (
-    <section id="skills" className="relative py-20 sm:py-24 lg:py-28">
+    <section id="skills" className="relative py-16 sm:py-24 lg:py-28">
       <div
         aria-hidden="true"
         style={{ backgroundColor: 'var(--orb-2)' }}
@@ -39,7 +39,7 @@ export default function Skills() {
           subtitle="The core frontend languages, styling frameworks, and e-commerce tools I use to build modern web experiences."
         />
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
           {SKILLS.map((skill, index) => {
             const Icon = SKILL_ICON_MAP[skill.name]
             return (
@@ -61,13 +61,13 @@ export default function Skills() {
                   className="absolute inset-x-0 top-0 h-1 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                 />
 
-                <div className="flex items-start justify-between gap-4">
+                <div className="flex items-start justify-between gap-3">
                   <div
-                    className={`flex h-14 w-14 items-center justify-center rounded-2xl border bg-gradient-to-br transition-transform duration-300 group-hover:scale-110 ${skill.accent}`}
+                    className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border bg-gradient-to-br transition-transform duration-300 group-hover:scale-110 sm:h-14 sm:w-14 ${skill.accent}`}
                   >
-                    {Icon && <Icon className="h-7 w-7" aria-hidden="true" />}
+                    {Icon && <Icon className="h-6 w-6 sm:h-7 sm:w-7" aria-hidden="true" />}
                   </div>
-                  <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface-solid)] px-2.5 py-1 text-[11px] font-medium text-[var(--ink-muted)]">
+                  <span className="rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface-solid)] px-2.5 py-1 text-right text-[11px] font-medium text-[var(--ink-muted)]">
                     {skill.category}
                   </span>
                 </div>

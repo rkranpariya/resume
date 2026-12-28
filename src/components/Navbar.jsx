@@ -57,7 +57,7 @@ export default function Navbar() {
     >
       <nav
         aria-label="Primary Navigation"
-        className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8"
+        className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3.5 sm:px-6 sm:py-4 lg:px-8"
       >
         {/* Brand Logo: RD */}
         <a
@@ -132,7 +132,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25, ease: 'easeInOut' }}
-            className="glass-nav overflow-hidden border-t border-[var(--border-subtle)] lg:hidden"
+            className="glass-nav max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-[var(--border-subtle)] lg:hidden"
           >
             <div className="mx-auto max-w-7xl space-y-1 px-4 pb-6 pt-4 sm:px-6">
               {NAV_LINKS.map((link) => {

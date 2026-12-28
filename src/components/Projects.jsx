@@ -21,14 +21,14 @@ export default function Projects() {
   }, [])
 
   return (
-    <section id="projects" className="relative py-20 sm:py-24 lg:py-28">
+    <section id="projects" className="relative py-16 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           title="Featured Projects"
           subtitle="Selected responsive websites and e-commerce storefront projects built with clean frontend architecture."
         />
 
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
           {PROJECTS.map((project, index) => (
             <motion.article
               key={project.id}
@@ -53,7 +53,7 @@ export default function Projects() {
               </div>
 
               {/* Card Content */}
-              <div className="flex flex-1 flex-col justify-between p-6">
+              <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
                 <div>
                   <span className="text-xs font-semibold uppercase tracking-wider text-[var(--accent-2)]">
                     {project.subtitle}
@@ -79,13 +79,13 @@ export default function Projects() {
                 </div>
 
                 {/* Card Action Buttons */}
-                <div className="mt-6 flex items-center gap-3 border-t border-[var(--border-subtle)] pt-5">
+                <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[var(--border-subtle)] pt-5">
                   <button
                     type="button"
                     onClick={() => setSelectedProject(project)}
-                    className="accent-btn inline-flex flex-1 items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-300"
+                    className="accent-btn inline-flex flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-300"
                   >
-                    <Eye className="h-4 w-4" />
+                    <Eye className="h-4 w-4 shrink-0" />
                     <span>View Project</span>
                   </button>
 
@@ -94,9 +94,9 @@ export default function Projects() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`View ${project.title} source code on GitHub`}
-                    className="inline-flex items-center justify-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-solid)] px-4 py-2.5 text-sm font-semibold text-[var(--ink-primary)] transition-colors duration-200 hover:border-[var(--accent-1)] hover:text-[var(--accent-1)]"
+                    className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-solid)] px-4 py-2.5 text-sm font-semibold text-[var(--ink-primary)] transition-colors duration-200 hover:border-[var(--accent-1)] hover:text-[var(--accent-1)]"
                   >
-                    <Github className="h-4 w-4 text-[var(--accent-1)]" />
+                    <Github className="h-4 w-4 shrink-0 text-[var(--accent-1)]" />
                     <span>GitHub</span>
                   </a>
                 </div>
@@ -114,7 +114,7 @@ export default function Projects() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={() => setSelectedProject(null)}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-4 backdrop-blur-md"
+            className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/40 p-3 backdrop-blur-md sm:p-4"
             role="dialog"
             aria-modal="true"
             aria-labelledby="project-modal-title"
@@ -125,13 +125,13 @@ export default function Projects() {
               exit={{ opacity: 0, scale: 0.94, y: 16 }}
               transition={{ duration: 0.25 }}
               onClick={(event) => event.stopPropagation()}
-              className="glass-card gradient-border relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl bg-[var(--bg-surface-solid)] p-6 sm:p-8"
+              className="glass-card gradient-border relative max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-3xl bg-[var(--bg-surface-solid)] p-5 sm:p-8"
             >
               <button
                 type="button"
                 onClick={() => setSelectedProject(null)}
                 aria-label="Close project details"
-                className="absolute right-5 top-5 inline-flex h-9 w-9 items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-solid)] text-[var(--ink-primary)] shadow-sm transition-colors hover:text-[var(--accent-1)]"
+                className="absolute right-4 top-4 z-10 inline-flex h-9 w-9 items-center justify-center rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-solid)] text-[var(--ink-primary)] shadow-sm transition-colors hover:text-[var(--accent-1)] sm:right-5 sm:top-5"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -181,11 +181,11 @@ export default function Projects() {
                   ))}
                 </ul>
 
-                <div className="mt-7 flex flex-wrap items-center justify-end gap-3 border-t border-[var(--border-subtle)] pt-5">
+                <div className="mt-7 flex flex-col-reverse gap-3 border-t border-[var(--border-subtle)] pt-5 sm:flex-row sm:flex-wrap sm:items-center sm:justify-end">
                   <button
                     type="button"
                     onClick={() => setSelectedProject(null)}
-                    className="rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-solid)] px-4 py-2.5 text-sm font-medium text-[var(--ink-secondary)] transition-colors hover:text-[var(--ink-primary)]"
+                    className="w-full rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface-solid)] px-4 py-2.5 text-sm font-medium text-[var(--ink-secondary)] transition-colors hover:text-[var(--ink-primary)] sm:w-auto"
                   >
                     Close
                   </button>
@@ -193,7 +193,7 @@ export default function Projects() {
                     href={selectedProject.viewproject}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="accent-btn inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all"
+                    className="accent-btn inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all sm:w-auto"
                   >
                     <Github className="h-4 w-4" />
                     <span>Open GitHub Repository</span>

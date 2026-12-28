@@ -12,7 +12,7 @@ export default function ThemeSwitcher({ activeTheme, onSelectTheme }) {
     PORTFOLIO_THEMES.find((item) => item.id === activeTheme) || PORTFOLIO_THEMES[0]
 
   return (
-    <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2.5">
+    <div className="fixed bottom-4 right-4 z-40 flex max-w-[calc(100vw-2rem)] flex-col items-end gap-2.5 sm:bottom-5 sm:right-5">
       <AnimatePresence>
         {open && (
           <motion.div
@@ -20,7 +20,7 @@ export default function ThemeSwitcher({ activeTheme, onSelectTheme }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.95 }}
             transition={{ duration: 0.2 }}
-            className="glass-card gradient-border w-60 rounded-2xl p-3 shadow-xl"
+            className="glass-card gradient-border w-60 max-w-full rounded-2xl p-3 shadow-xl"
             role="menu"
             aria-label="Choose color palette"
           >

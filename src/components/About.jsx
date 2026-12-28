@@ -35,7 +35,7 @@ const ABOUT_CARDS = [
  */
 export default function About() {
   return (
-    <section id="about" className="relative py-20 sm:py-24 lg:py-28">
+    <section id="about" className="relative py-16 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="About Me"
@@ -43,14 +43,14 @@ export default function About() {
           subtitle="Bridging thoughtful UI design with reliable frontend engineering and Shopify e-commerce customization."
         />
 
-        <div className="grid items-stretch gap-8 lg:grid-cols-12">
+        <div className="grid items-stretch gap-6 sm:gap-8 lg:grid-cols-12">
           {/* Narrative Card */}
           <motion.div
             initial={{ opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55 }}
-            className="glass-card gradient-border flex flex-col justify-between rounded-3xl p-7 sm:p-9 lg:col-span-7"
+            className="glass-card gradient-border flex min-w-0 flex-col justify-between rounded-3xl p-5 sm:p-8 lg:col-span-7 lg:p-9"
           >
             <div>
               <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[var(--border-strong)] bg-[var(--bg-pill)] px-3.5 py-1 text-xs font-semibold text-[var(--accent-1)]">
@@ -87,7 +87,7 @@ export default function About() {
           </motion.div>
 
           {/* Highlight Tiles */}
-          <div className="grid gap-4 sm:grid-cols-2 lg:col-span-5">
+          <div className="grid min-w-0 gap-4 sm:grid-cols-2 lg:col-span-5">
             {ABOUT_CARDS.map((card, index) => {
               const Icon = card.icon
               return (
@@ -98,7 +98,7 @@ export default function About() {
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.45, delay: index * 0.08 }}
                   whileHover={{ y: -4 }}
-                  className="glass-card flex flex-col justify-between rounded-2xl p-6 transition-all duration-300 hover:border-[var(--border-strong)]"
+                  className="glass-card flex min-w-0 flex-col justify-between rounded-2xl p-5 transition-all duration-300 hover:border-[var(--border-strong)] xl:p-6"
                 >
                   <div
                     className={`inline-flex h-11 w-11 items-center justify-center rounded-xl border ${card.accent}`}

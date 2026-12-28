@@ -127,7 +127,7 @@ export default function Contact() {
     'w-full rounded-xl border bg-[var(--bg-surface-solid)] px-4 py-3 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] transition-colors focus:outline-none focus:ring-2'
 
   return (
-    <section id="contact" className="relative py-20 sm:py-24 lg:py-28">
+    <section id="contact" className="relative py-16 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Get In Touch"
@@ -135,14 +135,14 @@ export default function Contact() {
           subtitle="Interested in collaborating on a frontend or Shopify project? Let’s connect."
         />
 
-        <div className="grid gap-8 lg:grid-cols-12">
+        <div className="grid gap-6 sm:gap-8 lg:grid-cols-12">
           {/* Left Info Panel */}
           <motion.div
             initial={{ opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55 }}
-            className="glass-card gradient-border flex flex-col justify-between rounded-3xl p-7 sm:p-8 lg:col-span-5"
+            className="glass-card gradient-border flex min-w-0 flex-col justify-between rounded-3xl p-5 sm:p-8 lg:col-span-5"
           >
             <div>
               <h3 className="font-display text-2xl font-bold text-[var(--ink-primary)]">
@@ -158,7 +158,7 @@ export default function Contact() {
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-pill)] text-[var(--accent-1)]">
                     <MapPin className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
                       Location
                     </p>
@@ -177,11 +177,11 @@ export default function Contact() {
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[color-mix(in_srgb,var(--accent-2)_28%,transparent)] bg-[color-mix(in_srgb,var(--accent-2)_12%,transparent)] text-[var(--accent-2)] transition-transform group-hover:scale-105">
                     <Github className="h-5 w-5" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
                       GitHub Profile
                     </p>
-                    <p className="mt-1 font-medium text-[var(--ink-primary)] group-hover:text-[var(--accent-1)]">
+                    <p className="mt-1 break-all font-medium text-[var(--ink-primary)] group-hover:text-[var(--accent-1)]">
                       github.com/rkranpariya
                     </p>
                   </div>
@@ -202,7 +202,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.55 }}
-            className="glass-card gradient-border rounded-3xl p-7 sm:p-8 lg:col-span-7"
+            className="glass-card gradient-border min-w-0 rounded-3xl p-5 sm:p-8 lg:col-span-7"
           >
             <form onSubmit={handleSubmit} noValidate className="space-y-5">
               <div className="grid gap-5 sm:grid-cols-2">

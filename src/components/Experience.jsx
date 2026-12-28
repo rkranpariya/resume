@@ -8,7 +8,7 @@ import { EXPERIENCE_ITEMS } from '../data/portfolioData'
  */
 export default function Experience() {
   return (
-    <section id="experience" className="relative py-20 sm:py-24 lg:py-28">
+    <section id="experience" className="relative py-16 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Journey"
@@ -24,17 +24,17 @@ export default function Experience() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.55, delay: index * 0.1 }}
-              className="relative pl-14 sm:pl-20"
+              className="relative pl-12 sm:pl-20"
             >
               {/* Timeline node icon */}
               <div className="absolute left-0 top-6 flex h-10 w-10 items-center justify-center rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface-solid)] text-[var(--accent-1)] shadow-md sm:left-2 sm:h-12 sm:w-12">
                 <Briefcase className="h-5 w-5" />
               </div>
 
-              <div className="glass-card gradient-border rounded-3xl p-6 sm:p-8">
-                <div className="flex flex-wrap items-start justify-between gap-4">
-                  <div>
-                    <h3 className="font-display text-2xl font-bold text-[var(--ink-primary)]">
+              <div className="glass-card gradient-border rounded-3xl p-5 sm:p-8">
+                <div className="flex flex-wrap items-start justify-between gap-3 sm:gap-4">
+                  <div className="min-w-0">
+                    <h3 className="font-display text-xl font-bold text-[var(--ink-primary)] sm:text-2xl">
                       {item.title}
                     </h3>
                     <div className="mt-2 flex flex-wrap items-center gap-4 text-sm text-[var(--ink-muted)]">

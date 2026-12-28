@@ -31,7 +31,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="theme-canvas relative min-h-screen">
+      <div className="theme-canvas relative min-h-screen overflow-x-clip">
         <Navbar />
         <main>
           <Hero />

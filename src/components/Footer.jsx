@@ -12,10 +12,10 @@ export default function Footer() {
   return (
     <footer
       style={{ backgroundColor: 'var(--bg-canvas-alt)' }}
-      className="border-t border-[var(--border-subtle)] py-12 transition-colors duration-300"
+      className="border-t border-[var(--border-subtle)] pb-20 pt-12 transition-colors duration-300 md:py-12"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
+        <div className="flex flex-col items-center justify-between gap-6 md:flex-row md:gap-8">
           {/* RD Logo & Title */}
           <a
             href="#home"
@@ -49,7 +49,7 @@ export default function Footer() {
           </nav>
 
           {/* GitHub & Back to Top */}
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center justify-center gap-3">
             <a
               href={PERSONAL_INFO.githubUrl}
               target="_blank"
