@@ -138,10 +138,10 @@ export default function Contact() {
         <div className="grid gap-6 sm:gap-8 lg:grid-cols-12">
           {/* Left Info Panel */}
           <motion.div
-            initial={{ opacity: 0, x: -24 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.55 }}
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.05 }}
+            transition={{ duration: 0.5 }}
             className="glass-card gradient-border flex min-w-0 flex-col justify-between rounded-3xl p-5 sm:p-8 lg:col-span-5"
           >
             <div>
@@ -198,10 +198,10 @@ export default function Contact() {
 
           {/* Right Form Panel */}
           <motion.div
-            initial={{ opacity: 0, x: 24 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.55 }}
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.05 }}
+            transition={{ duration: 0.5 }}
             className="glass-card gradient-border min-w-0 rounded-3xl p-5 sm:p-8 lg:col-span-7"
           >
             <form onSubmit={handleSubmit} noValidate className="space-y-5">

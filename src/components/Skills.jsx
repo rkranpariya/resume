@@ -47,7 +47,7 @@ export default function Skills() {
                 key={skill.name}
                 initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ duration: 0.45, delay: index * 0.06 }}
                 whileHover={{ y: -6 }}
                 className={`group glass-card relative overflow-hidden rounded-2xl p-6 transition-all duration-300 hover:border-[var(--border-strong)] hover:shadow-xl ${skill.glow}`}

@@ -46,10 +46,10 @@ export default function About() {
         <div className="grid items-stretch gap-6 sm:gap-8 lg:grid-cols-12">
           {/* Narrative Card */}
           <motion.div
-            initial={{ opacity: 0, x: -24 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.25 }}
-            transition={{ duration: 0.55 }}
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.05 }}
+            transition={{ duration: 0.5 }}
             className="glass-card gradient-border flex min-w-0 flex-col justify-between rounded-3xl p-5 sm:p-8 lg:col-span-7 lg:p-9"
           >
             <div>
@@ -95,7 +95,7 @@ export default function About() {
                   key={card.label}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
+                  viewport={{ once: true, amount: 0.05 }}
                   transition={{ duration: 0.45, delay: index * 0.08 }}
                   whileHover={{ y: -4 }}
                   className="glass-card flex min-w-0 flex-col justify-between rounded-2xl p-5 transition-all duration-300 hover:border-[var(--border-strong)] xl:p-6"

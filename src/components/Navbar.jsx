@@ -44,8 +44,23 @@ export default function Navbar() {
     return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
-  const handleNavClick = () => {
+  const handleNavClick = (event, href) => {
     setIsOpen(false)
+    if (!href || !href.startsWith('#')) return
+
+    const target = document.querySelector(href)
+    if (!target) return
+
+    event.preventDefault()
+    setActiveSection(href)
+
+    const headerHeight = 76
+    const targetTop = target.getBoundingClientRect().top + window.scrollY - headerHeight
+    window.scrollTo({
+      top: Math.max(0, targetTop),
+      behavior: 'smooth',
+    })
+    window.history.replaceState(null, '', href)
   }
 
   return (
@@ -62,6 +77,7 @@ export default function Navbar() {
         {/* Brand Logo: RD */}
         <a
           href="#home"
+          onClick={(event) => handleNavClick(event, '#home')}
           className="group flex items-center gap-3 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--accent-1)]"
         >
           <span className="accent-btn flex h-10 w-10 items-center justify-center rounded-xl font-display text-lg font-bold tracking-tight transition-transform duration-300 group-hover:scale-105">
@@ -80,6 +96,7 @@ export default function Navbar() {
               <li key={link.href}>
                 <a
                   href={link.href}
+                  onClick={(event) => handleNavClick(event, link.href)}
                   className={`relative rounded-lg px-3.5 py-2 text-sm font-medium transition-colors duration-200 ${isActive
                     ? 'text-[var(--accent-1)]'
                     : 'text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]'
@@ -128,11 +145,11 @@ export default function Navbar() {
         {isOpen && (
           <motion.div
             id="mobile-nav-menu"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.25, ease: 'easeInOut' }}
-            className="glass-nav max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-[var(--border-subtle)] lg:hidden"
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.2, ease: 'easeOut' }}
+            className="glass-nav absolute left-0 right-0 top-full z-40 max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-[var(--border-subtle)] shadow-lg lg:hidden"
           >
             <div className="mx-auto max-w-7xl space-y-1 px-4 pb-6 pt-4 sm:px-6">
               {NAV_LINKS.map((link) => {
@@ -141,7 +158,7 @@ export default function Navbar() {
                   <a
                     key={link.href}
                     href={link.href}
-                    onClick={handleNavClick}
+                    onClick={(event) => handleNavClick(event, link.href)}
                     className={`block rounded-xl px-4 py-3 text-base font-medium transition-colors ${isActive
                       ? 'border border-[var(--border-strong)] bg-[var(--bg-pill)] text-[var(--accent-1)]'
                       : 'text-[var(--ink-secondary)] hover:bg-[var(--bg-hover)] hover:text-[var(--ink-primary)]'
@@ -155,7 +172,7 @@ export default function Navbar() {
                 <a
                   href={PERSONAL_INFO.resumePath}
                   download="Rinkal_Dholariya_Resume.pdf"
-                  onClick={handleNavClick}
+                  onClick={() => setIsOpen(false)}
                   className="accent-btn flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold"
                 >
                   <Download className="h-4 w-4" />

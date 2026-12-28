@@ -34,7 +34,7 @@ export default function Projects() {
               key={project.id}
               initial={{ opacity: 0, y: 28 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.05 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               whileHover={{ y: -8 }}
               className={`group glass-card gradient-border relative flex flex-col overflow-hidden rounded-3xl transition-shadow duration-300 hover:shadow-xl ${project.glowClass || ''}`}
