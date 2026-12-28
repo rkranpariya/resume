@@ -196,7 +196,7 @@ export default function Projects() {
                     className="accent-btn inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all sm:w-auto"
                   >
                     <Github className="h-4 w-4" />
-                    <span>Open GitHub Repository</span>
+                    <span>View project</span>
                   </a>
                 </div>
               </div>
